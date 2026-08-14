@@ -1,0 +1,9 @@
+.env
+node_modules/
+logs/
+*.key
+*.secret
+*.pem
+data/*.backup.json
+backups/temp/
+npm-debug.log*
